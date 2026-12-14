@@ -1,5 +1,4 @@
-// Cambiaremos esta URL por la de Render en la Etapa 2
-const API_URL = 'http://localhost:3000/api';
+const API_URL = 'https://portafolio-web-5c5i.onrender.com/api';
 
 document.getElementById('form-contacto').addEventListener('submit', async (e) => {
     e.preventDefault();
