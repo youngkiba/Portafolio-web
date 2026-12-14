@@ -1,0 +1,214 @@
+:root {
+    --azul-oscuro: #0a192f;
+    --azul-marino: #112240;
+    --azul-acento: #0077b6;
+    --cian-tech: #00b4d8;
+    --blanco: #ffffff;
+    --gris-claro: #f4f7f6;
+    --texto-oscuro: #1e293b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background-color: var(--blanco);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+.logo span {
+    color: var(--cian-tech);
+}
+
+.navbar a {
+    color: var(--blanco);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--cian-tech);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, var(--azul-oscuro) 0%, var(--azul-marino) 100%);
+    color: var(--blanco);
+    padding: 6rem 8%;
+    text-align: center;
+}
+
+.badge {
+    background-color: rgba(0, 180, 216, 0.15);
+    color: var(--cian-tech);
+    border: 1px solid var(--cian-tech);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero h2 {
+    color: var(--cian-tech);
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+    color: #cbd5e1;
+}
+
+/* Botones */
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 0.85rem 1.8rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    font-size: 1rem;
+}
+
+.btn-whatsapp {
+    background-color: #25d366;
+    color: var(--blanco);
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 2px solid var(--cian-tech);
+    color: var(--cian-tech);
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--cian-tech);
+    color: var(--azul-oscuro);
+}
+
+.btn-primary {
+    background-color: var(--azul-marino);
+    color: var(--blanco);
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: var(--azul-acento);
+}
+
+/* Servicios */
+.servicios-section {
+    padding: 5rem 8%;
+    background-color: var(--blanco);
+    text-align: center;
+}
+
+.servicios-section h3, .contacto-section h3 {
+    font-size: 2rem;
+    color: var(--azul-oscuro);
+    margin-bottom: 2.5rem;
+}
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card-servicio {
+    background-color: var(--gris-claro);
+    border-top: 4px solid var(--azul-marino);
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(10, 25, 47, 0.08);
+}
+
+.card-servicio h4 {
+    color: var(--azul-oscuro);
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Contacto */
+.contacto-section {
+    padding: 5rem 8%;
+    background-color: var(--gris-claro);
+    text-align: center;
+}
+
+.form-box {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-box input, .form-box textarea {
+    padding: 0.9rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.estado-msg {
+    font-weight: 600;
+    color: var(--azul-acento);
+}
+
+footer {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 1.5rem;
+}

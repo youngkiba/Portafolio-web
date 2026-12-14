@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Ingeniero de Sistemas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">&lt;Dev<span>Systems</span>/&gt;</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge" id="perfil-universidad">🎓 Corporacion Universitaria Latino Americana</span>
+            <h1 id="perfil-nombre">Sebastian Mercado Charris</h1>
+            <h2 id="perfil-titulo">Ingeniero de Sistemas &amp; Desarrollador de Software</h2>
+            <p>Especializado en desarrollo de software a medida y soporte técnico integral para infraestructura y equipos de cómputo.</p>
+            
+           <div class="cta-buttons">
+    <a id="btn-whatsapp" href="https://wa.me/573213240641?text=Hola%20Sebastian%2C%20vi%20tu%20portafolio%20web%20y%20me%20gustar%C3%ADa%20cotizar%20un%20servicio." target="_blank" class="btn btn-whatsapp">
+        Contactar por WhatsApp
+    </a>
+    <a id="btn-correo" href="mailto:sebasmch3@gmail.com" class="btn btn-outline">
+        Enviar Correo
+    </a>
+</div>
+        </div>
+    </main>
+
+    <section id="servicios" class="servicios-section">
+        <h3>Mis Servicios Tecnológicos</h3>
+       <div id="contenedor-servicios" class="grid-servicios">
+            <div class="card-servicio">
+                <h4>Desarrollo de Software</h4>
+                <p>Creación de aplicaciones web, sistemas a medida y automatización de procesos.</p>
+            </div>
+            <div class="card-servicio">
+                <h4>Mantenimiento de Equipos</h4>
+                <p>Diagnóstico, reparación, optimización de hardware y mantenimiento preventivo/correctivo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto-section">
+        <h3>Envíame un mensaje directo</h3>
+        <form id="form-contacto" class="form-box">
+            <input type="text" id="nombreCliente" placeholder="Tu nombre" required>
+            <input type="email" id="correoCliente" placeholder="Tu correo electrónico" required>
+            <textarea id="mensaje" rows="4" placeholder="¿En qué proyecto o mantenimiento te puedo ayudar?" required></textarea>
+            <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+            <p id="estado-envio" class="estado-msg"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 - Ingeniería de Sistemas & Desarrollo de Software</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
